@@ -4,7 +4,7 @@
     "lib": ["es2024"],
     "module": "es2022",
     "moduleResolution": "bundler",
-    "types": ["./worker-configuration.d.ts", "node", "@cloudflare/vitest-plugin/types"],
+    "types": ["./.cloudflare/types/index.d.ts", "node", "@cloudflare/vitest-plugin/types"],
     "strict": true,
     "noEmit": true,
     "isolatedModules": true,
@@ -12,5 +12,5 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true
   },
-  "include": ["src/**/*.ts", "test/**/*.ts", "vitest.config.ts", "worker-configuration.d.ts"]
+  "include": ["src/**/*.ts", "test/**/*.ts", "vitest.config.ts", ".cloudflare/types"]
 }

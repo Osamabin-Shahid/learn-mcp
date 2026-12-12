@@ -1,4 +1,4 @@
-// Entry point of the learn-mcp-step-01 Worker: a stateless remote MCP server at /mcp.
+// Entry point of the learn-mcp-step-02 Worker: a stateless remote MCP server at /mcp.
 //
 // Two lifetimes matter here:
 // - The handler below is created once per isolate. It holds only configuration
@@ -12,7 +12,7 @@ import { createMcpHandler } from "agents/mcp/server";
 import { registerTools } from "./tools";
 
 function createServer(): McpServer {
-  const server = new McpServer({ name: "learn-mcp-step-01", version: "0.1.0" });
+  const server = new McpServer({ name: "learn-mcp-step-02", version: "0.1.0" });
   registerTools(server);
   return server;
 }
