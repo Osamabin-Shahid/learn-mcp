@@ -8,6 +8,8 @@ export default defineConfig({
     cloudflareTest({
       main: "./src/index.ts", // Worker ka entrypoint, jis ke saath tests chalte hain
       wrangler: { configPath: "./cloudflare.config.ts" }, // baaqi setup (naam, date) yahan se
+      // Tests ke liye ek local, nakli (simulated) KV "NOTES", asli Cloudflare KV nahi.
+      miniflare: { kvNamespaces: ["NOTES"] },
     }),
   ],
 });
